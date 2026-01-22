@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Blog content styling */
+.blog-content h2 {
+  @apply text-2xl font-bold text-gray-900 mt-8 mb-4;
+}
+
+.blog-content h3 {
+  @apply text-xl font-bold text-gray-900 mt-6 mb-3;
+}
+
+.blog-content p {
+  @apply text-gray-700 leading-relaxed mb-4;
+}
+
+.blog-content ul,
+.blog-content ol {
+  @apply text-gray-700 mb-4 ml-6;
+}
+
+.blog-content li {
+  @apply mb-2;
+}
+
+.blog-content ul {
+  @apply list-disc;
+}
+
+.blog-content ol {
+  @apply list-decimal;
+}
+
+.blog-content a {
+  @apply text-amber-600 no-underline hover:underline;
+}
+
+.blog-content strong {
+  @apply font-bold text-gray-900;
+}
+
+.blog-content em {
+  @apply italic;
+}
