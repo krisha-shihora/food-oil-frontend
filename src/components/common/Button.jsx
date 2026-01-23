@@ -17,9 +17,9 @@ export const Button = forwardRef(
 
     const variantClasses = {
       primary:
-        'bg-amber-600 text-white hover:bg-amber-700 active:bg-amber-800 focus:ring-amber-500 shadow-md hover:shadow-lg',
+        'bg-[#e0a503] text-white hover:bg-[#c89403] active:bg-[#b08302] focus:ring-[#e0a503] shadow-md hover:shadow-lg',
       secondary:
-        'bg-emerald-700 text-white hover:bg-emerald-800 active:bg-emerald-900 focus:ring-emerald-500 shadow-md hover:shadow-lg',
+        'bg-[#008fc4] text-white hover:bg-[#007aa3] active:bg-[#006682] focus:ring-[#008fc4] shadow-md hover:shadow-lg',
     };
 
     const combinedClasses = `${baseClasses} ${variantClasses[variant]} ${className}`.trim();

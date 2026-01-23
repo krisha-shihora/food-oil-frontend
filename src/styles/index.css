@@ -33,7 +33,7 @@
 }
 
 .blog-content a {
-  @apply text-amber-600 no-underline hover:underline;
+  @apply text-[#008fc4] no-underline hover:underline;
 }
 
 .blog-content strong {

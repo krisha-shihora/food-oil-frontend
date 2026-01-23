@@ -73,12 +73,12 @@ export const Home = () => {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-amber-50 via-white to-emerald-50 py-12 md:py-20 lg:py-28">
+      <section className="bg-gradient-to-br from-[#eee8ef] via-white to-[#afc3ce] py-12 md:py-20 lg:py-28">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
               Premium Quality Oils for
-              <span className="text-amber-600"> Health & Wellness</span>
+              <span className="text-[#008fc4]"> Health & Wellness</span>
             </h1>
             <p className="text-lg md:text-xl text-gray-700 mb-8 max-w-2xl mx-auto">
               Discover our collection of cold-pressed, organic oils sourced from the finest ingredients worldwide. 
@@ -110,7 +110,7 @@ export const Home = () => {
           />
           {loading ? (
             <div className="flex justify-center items-center py-12">
-              <Loader2 className="w-8 h-8 text-amber-600 animate-spin" />
+              <Loader2 className="w-8 h-8 text-[#008fc4] animate-spin" />
             </div>
           ) : (
             <>
@@ -120,7 +120,7 @@ export const Home = () => {
                     key={product.slug}
                     className="bg-white rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 overflow-hidden border border-gray-100"
                   >
-                    <div className="w-full h-48 bg-amber-100 overflow-hidden">
+                    <div className="w-full h-48 bg-[#eee8ef] overflow-hidden">
                       <img
                         src={product.image}
                         alt={product.name}
@@ -130,7 +130,7 @@ export const Home = () => {
                           const parent = e.target.parentElement;
                           if (parent && !parent.querySelector('.image-placeholder')) {
                             const placeholder = document.createElement('div');
-                            placeholder.className = 'image-placeholder w-full h-full flex items-center justify-center bg-gradient-to-br from-amber-200 to-emerald-200 text-gray-700 font-semibold text-sm p-4 text-center';
+                            placeholder.className = 'image-placeholder w-full h-full flex items-center justify-center bg-gradient-to-br from-[#afc3ce] to-[#008fc4] text-gray-700 font-semibold text-sm p-4 text-center';
                             placeholder.textContent = product.name;
                             parent.appendChild(placeholder);
                           }
@@ -141,12 +141,12 @@ export const Home = () => {
                       <h3 className="text-xl font-bold text-gray-900 mb-2">{product.name}</h3>
                       <p className="text-gray-600 text-sm mb-4 line-clamp-2">{product.description}</p>
                       <div className="flex items-center justify-between">
-                        <span className="text-amber-600 font-semibold">
+                        <span className="text-[#e0a503] font-semibold">
                           From {product.packSizes && product.packSizes.length > 0 ? product.packSizes[0]?.price : 'N/A'}
                         </span>
                         <Link
                           to={`/products/${product.slug}`}
-                          className="text-emerald-700 hover:text-emerald-800 font-medium text-sm flex items-center gap-1"
+                          className="text-[#008fc4] hover:text-[#007aa3] font-medium text-sm flex items-center gap-1"
                         >
                           View Details
                           <ArrowRight className="w-4 h-4" />
@@ -172,7 +172,7 @@ export const Home = () => {
       </section>
 
       {/* Why Choose Us Section */}
-      <section className="py-12 md:py-16 lg:py-20 bg-gradient-to-b from-white to-amber-50">
+      <section className="py-12 md:py-16 lg:py-20 bg-gradient-to-b from-white to-[#eee8ef]">
         <div className="container mx-auto px-4">
           <SectionHeader
             title="Why Choose Us"
@@ -184,7 +184,7 @@ export const Home = () => {
                 key={index}
                 className="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 text-center"
               >
-                <div className="text-amber-600 mb-4 flex justify-center">
+                <div className="text-[#008fc4] mb-4 flex justify-center">
                   {feature.icon}
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">{feature.title}</h3>
@@ -206,7 +206,7 @@ export const Home = () => {
             {certifications.map((cert, index) => (
               <div
                 key={index}
-                className="bg-gradient-to-br from-amber-50 to-emerald-50 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 text-center border border-amber-100"
+                className="bg-gradient-to-br from-[#eee8ef] to-[#afc3ce] p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 text-center border border-[#eee8ef]"
               >
                 <div className="text-4xl mb-3">{cert.icon}</div>
                 <h4 className="text-sm md:text-base font-semibold text-gray-800">{cert.name}</h4>
@@ -225,7 +225,7 @@ export const Home = () => {
       </section>
 
       {/* Testimonials Section */}
-      <section className="py-12 md:py-16 lg:py-20 bg-gradient-to-b from-amber-50 to-white">
+      <section className="py-12 md:py-16 lg:py-20 bg-gradient-to-b from-[#eee8ef] to-white">
         <div className="container mx-auto px-4">
           <SectionHeader
             title="What Our Customers Say"
@@ -235,10 +235,10 @@ export const Home = () => {
             {featuredTestimonials.map((testimonial, index) => (
               <div
                 key={index}
-                className="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 border-l-4 border-amber-600"
+                className="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 border-l-4 border-[#008fc4]"
               >
                 <div className="flex items-start mb-4">
-                  <CheckCircle className="w-6 h-6 text-emerald-600 flex-shrink-0 mt-1" />
+                  <CheckCircle className="w-6 h-6 text-[#008fc4] flex-shrink-0 mt-1" />
                   <p className="text-gray-700 text-sm ml-2 italic">
                     "{testimonial.message}"
                   </p>
@@ -254,25 +254,25 @@ export const Home = () => {
       </section>
 
       {/* Call-to-Action Section */}
-      <section className="py-12 md:py-16 lg:py-20 bg-gradient-to-r from-amber-600 to-emerald-700 text-white">
+      <section className="py-12 md:py-16 lg:py-20 bg-gradient-to-r from-[#1b2666] to-[#008fc4] text-white">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
               Ready to Experience Premium Quality?
             </h2>
-            <p className="text-lg md:text-xl mb-8 text-amber-50">
+            <p className="text-lg md:text-xl mb-8 text-white">
               Join thousands of satisfied customers who trust us for their cooking and wellness needs. 
               Start your journey to better health today.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link to="/products">
-                <Button variant="primary" className="bg-white text-amber-600 hover:bg-amber-50">
+                <Button variant="primary" className="bg-white text-[#1b2666] hover:bg-[#eee8ef]">
                   Shop Now
                   <ArrowRight className="ml-2 w-5 h-5" />
                 </Button>
               </Link>
               <Link to="/contact">
-                <Button variant="secondary" className="bg-emerald-800 hover:bg-emerald-900 border-2 border-white">
+                <Button variant="secondary" className="bg-[#008fc4] hover:bg-[#007aa3] border-2 border-white">
                   Contact Us
                 </Button>
               </Link>

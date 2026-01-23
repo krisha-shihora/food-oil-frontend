@@ -44,15 +44,15 @@ export const Blogs = () => {
   const categories = Array.from(new Set(blogs.map((blog) => blog.category)));
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-white to-amber-50">
+    <div className="min-h-screen bg-gradient-to-b from-white to-[#eee8ef]">
       {/* Hero Section */}
-      <section className="bg-gradient-to-r from-amber-600 to-emerald-700 text-white py-12 md:py-16">
+      <section className="bg-gradient-to-r from-[#1b2666] to-[#008fc4] text-white py-12 md:py-16">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-4">
               Health & Cooking Blog
             </h1>
-            <p className="text-lg md:text-xl text-amber-50">
+            <p className="text-lg md:text-xl text-white">
               Discover expert tips, health benefits, and cooking guides for premium oils
             </p>
           </div>
@@ -69,7 +69,7 @@ export const Blogs = () => {
 
           {loading && (
             <div className="flex justify-center items-center py-12">
-              <Loader2 className="w-8 h-8 text-amber-600 animate-spin" />
+              <Loader2 className="w-8 h-8 text-[#008fc4] animate-spin" />
               <span className="ml-3 text-gray-600">Loading blogs...</span>
             </div>
           )}
@@ -110,7 +110,7 @@ export const Blogs = () => {
                     {categories.map((category) => (
                       <span
                         key={category}
-                        className="px-4 py-2 bg-amber-100 text-amber-700 rounded-full text-sm font-medium"
+                        className="px-4 py-2 bg-[#eee8ef] text-[#008fc4] rounded-full text-sm font-medium"
                       >
                         {category}
                       </span>

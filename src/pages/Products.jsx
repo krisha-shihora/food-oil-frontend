@@ -34,7 +34,7 @@ export const Products = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-white to-amber-50 py-8 md:py-12">
+    <div className="min-h-screen bg-gradient-to-b from-white to-[#eee8ef] py-8 md:py-12">
       <div className="container mx-auto px-4">
         <SectionHeader
           title="Our Premium Oil Collection"
@@ -43,7 +43,7 @@ export const Products = () => {
         
         {loading && (
           <div className="flex justify-center items-center py-12">
-            <Loader2 className="w-8 h-8 text-amber-600 animate-spin" />
+            <Loader2 className="w-8 h-8 text-[#008fc4] animate-spin" />
             <span className="ml-3 text-gray-600">Loading products...</span>
           </div>
         )}

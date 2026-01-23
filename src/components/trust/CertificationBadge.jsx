@@ -26,10 +26,10 @@ export const CertificationBadge = ({
 
   return (
     <div
-      className={`bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 border-2 border-amber-100 hover:border-amber-300 ${className}`}
+      className={`bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 border-2 border-[#eee8ef] hover:border-[#008fc4] ${className}`}
     >
       <div className="flex flex-col items-center text-center">
-        <div className="text-amber-600 mb-4">
+        <div className="text-[#e0a503] mb-4">
           {iconEmoji ? (
             <span className="text-5xl">{iconEmoji}</span>
           ) : (

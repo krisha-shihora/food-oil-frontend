@@ -17,7 +17,7 @@ export const BlogCard = ({ slug, title, image, category, excerpt }) => {
     <article className="bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-100 group">
       <Link to={`/blogs/${slug}`} className="block">
         {/* Image Section - Image-heavy style */}
-        <div className="w-full h-64 bg-amber-100 overflow-hidden">
+        <div className="w-full h-64 bg-[#eee8ef] overflow-hidden">
           <img
             src={image}
             alt={title}
@@ -27,7 +27,7 @@ export const BlogCard = ({ slug, title, image, category, excerpt }) => {
               const parent = e.target.parentElement;
               if (parent && !parent.querySelector('.image-placeholder')) {
                 const placeholder = document.createElement('div');
-                placeholder.className = 'image-placeholder w-full h-full flex items-center justify-center bg-gradient-to-br from-amber-200 to-emerald-200 text-gray-700 font-semibold text-sm p-4 text-center';
+                placeholder.className = 'image-placeholder w-full h-full flex items-center justify-center bg-gradient-to-br from-[#afc3ce] to-[#008fc4] text-gray-700 font-semibold text-sm p-4 text-center';
                 placeholder.textContent = title;
                 parent.appendChild(placeholder);
               }
@@ -39,13 +39,13 @@ export const BlogCard = ({ slug, title, image, category, excerpt }) => {
         <div className="p-6">
           {/* Category Badge */}
           <div className="mb-3">
-            <span className="inline-block px-3 py-1 text-xs font-semibold text-emerald-700 bg-emerald-100 rounded-full">
+            <span className="inline-block px-3 py-1 text-xs font-semibold text-[#008fc4] bg-[#afc3ce] rounded-full">
               {category}
             </span>
           </div>
 
           {/* Title */}
-          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-3 group-hover:text-amber-600 transition-colors line-clamp-2">
+          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-3 group-hover:text-[#008fc4] transition-colors line-clamp-2">
             {title}
           </h2>
 
@@ -58,7 +58,7 @@ export const BlogCard = ({ slug, title, image, category, excerpt }) => {
 
           {/* Read More Link */}
           <div className="flex items-center justify-between pt-4 border-t border-gray-100">
-            <span className="text-emerald-700 hover:text-emerald-800 font-medium text-sm flex items-center gap-1 group-hover:gap-2 transition-all">
+            <span className="text-[#008fc4] hover:text-[#007aa3] font-medium text-sm flex items-center gap-1 group-hover:gap-2 transition-all">
               Read More
               <ArrowRight className="w-4 h-4" />
             </span>
