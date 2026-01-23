@@ -92,28 +92,28 @@ export const BulkOrder = () => {
   return (
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
-      <section className="bg-gradient-to-r from-amber-600 to-emerald-700 text-white py-12 md:py-16 lg:py-20">
+      <section className="bg-gradient-to-r from-[#1b2666] to-[#008fc4] text-white py-12 md:py-16 lg:py-20">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <Building2 className="w-16 h-16 mx-auto mb-6 text-amber-200" />
+            <Building2 className="w-16 h-16 mx-auto mb-6 text-[#e0a503]" />
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
               Bulk Order Solutions for Businesses
             </h1>
-            <p className="text-lg md:text-xl text-amber-50 mb-8 leading-relaxed">
+            <p className="text-lg md:text-xl text-white mb-8 leading-relaxed">
               Partner with us for premium quality oils at competitive wholesale prices. 
               We serve restaurants, manufacturers, retailers, and businesses of all sizes 
               with reliable supply chain solutions.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="#enquiry-form">
-                <Button variant="primary" className="bg-white text-amber-600 hover:bg-amber-50">
+                <button className="inline-flex items-center justify-center px-6 py-3 md:px-8 md:py-3 text-sm md:text-base font-semibold rounded-lg transition-all duration-200 bg-white text-[#1b2666] hover:bg-[#eee8ef] border-2 border-[#1b2666] shadow-md hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-[#1b2666] focus:ring-offset-2">
                   Request a Quote
-                </Button>
+                </button>
               </a>
               <a href="#benefits">
-                <Button variant="secondary" className="bg-emerald-800 hover:bg-emerald-900 border-2 border-white">
+                <button className="inline-flex items-center justify-center px-6 py-3 md:px-8 md:py-3 text-sm md:text-base font-semibold rounded-lg transition-all duration-200 bg-[#008fc4] text-white hover:bg-[#007aa3] border-2 border-white shadow-md hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-[#008fc4] focus:ring-offset-2">
                   Learn More
-                </Button>
+                </button>
               </a>
             </div>
           </div>
@@ -121,7 +121,7 @@ export const BulkOrder = () => {
       </section>
 
       {/* Bulk Purchase Benefits Section */}
-      <section id="benefits" className="py-12 md:py-16 lg:py-20 bg-gradient-to-b from-white to-amber-50">
+      <section id="benefits" className="py-12 md:py-16 lg:py-20 bg-gradient-to-b from-white to-[#eee8ef]">
         <div className="container mx-auto px-4">
           <SectionHeader
             title="Why Choose Our Bulk Order Solutions"
@@ -133,7 +133,7 @@ export const BulkOrder = () => {
                 key={index}
                 className="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 border border-gray-100"
               >
-                <div className="text-amber-600 mb-4">{benefit.icon}</div>
+                <div className="text-[#008fc4] mb-4">{benefit.icon}</div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">{benefit.title}</h3>
                 <p className="text-gray-700 text-sm leading-relaxed">{benefit.description}</p>
               </div>
@@ -153,7 +153,7 @@ export const BulkOrder = () => {
             {industriesServed.map((industry, index) => (
               <div
                 key={index}
-                className="bg-gradient-to-br from-amber-50 to-emerald-50 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 border border-amber-100 text-center"
+                className="bg-gradient-to-br from-[#eee8ef] to-[#afc3ce] p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 border border-[#eee8ef] text-center"
               >
                 <div className="text-5xl mb-4">{industry.icon}</div>
                 <h3 className="text-lg font-bold text-gray-900 mb-2">{industry.name}</h3>
@@ -165,21 +165,21 @@ export const BulkOrder = () => {
       </section>
 
       {/* Minimum Order & Requirements Section */}
-      <section className="py-12 md:py-16 bg-amber-50">
+      <section className="py-12 md:py-16 bg-[#eee8ef]">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
-            <div className="bg-white rounded-lg shadow-lg p-8 md:p-12 border-2 border-amber-200">
+            <div className="bg-white rounded-lg shadow-lg p-8 md:p-12 border-2 border-[#afc3ce]">
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6 text-center">
                 Bulk Order Requirements
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div>
                   <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
-                    <CheckCircle className="w-6 h-6 text-emerald-600" />
+                    <CheckCircle className="w-6 h-6 text-[#008fc4]" />
                     Minimum Order
                   </h3>
                   <p className="text-gray-700 mb-4">
-                    Minimum order quantity: <strong className="text-amber-600">50 units</strong> per product
+                    Minimum order quantity: <strong className="text-[#008fc4]">50 units</strong> per product
                   </p>
                   <p className="text-gray-700 text-sm">
                     For orders below minimum quantity, please visit our regular product pages.
@@ -187,7 +187,7 @@ export const BulkOrder = () => {
                 </div>
                 <div>
                   <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
-                    <Shield className="w-6 h-6 text-amber-600" />
+                    <Shield className="w-6 h-6 text-[#008fc4]" />
                     Payment Terms
                   </h3>
                   <p className="text-gray-700 mb-4">
@@ -225,7 +225,7 @@ export const BulkOrder = () => {
                       type="text"
                       id="company-name"
                       name="company-name"
-                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition-colors"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#008fc4] focus:border-[#008fc4] outline-none transition-colors"
                       placeholder="Your Company Name"
                       required
                     />
@@ -237,7 +237,7 @@ export const BulkOrder = () => {
                     <select
                       id="industry"
                       name="industry"
-                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition-colors"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#008fc4] focus:border-[#008fc4] outline-none transition-colors"
                       required
                     >
                       <option value="">Select Industry</option>
@@ -264,7 +264,7 @@ export const BulkOrder = () => {
                       type="text"
                       id="contact-name"
                       name="contact-name"
-                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition-colors"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#008fc4] focus:border-[#008fc4] outline-none transition-colors"
                       placeholder="Your Full Name"
                       required
                     />
@@ -277,7 +277,7 @@ export const BulkOrder = () => {
                       type="email"
                       id="email"
                       name="email"
-                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition-colors"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#008fc4] focus:border-[#008fc4] outline-none transition-colors"
                       placeholder="your.email@company.com"
                       required
                     />
@@ -293,7 +293,7 @@ export const BulkOrder = () => {
                       type="tel"
                       id="phone"
                       name="phone"
-                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition-colors"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#008fc4] focus:border-[#008fc4] outline-none transition-colors"
                       placeholder="+1 (234) 567-8900"
                       required
                     />
@@ -306,7 +306,7 @@ export const BulkOrder = () => {
                       type="text"
                       id="country"
                       name="country"
-                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition-colors"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#008fc4] focus:border-[#008fc4] outline-none transition-colors"
                       placeholder="Your Country"
                       required
                     />
@@ -322,7 +322,7 @@ export const BulkOrder = () => {
                     id="products-interest"
                     name="products-interest"
                     rows="3"
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition-colors"
+                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#008fc4] focus:border-[#008fc4] outline-none transition-colors"
                     placeholder="List the products you're interested in ordering (e.g., Extra Virgin Olive Oil, Coconut Oil, etc.)"
                     required
                   />
@@ -336,7 +336,7 @@ export const BulkOrder = () => {
                     type="text"
                     id="quantity"
                     name="quantity"
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition-colors"
+                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#008fc4] focus:border-[#008fc4] outline-none transition-colors"
                     placeholder="e.g., 500 units, 1000L, etc."
                   />
                 </div>
@@ -349,7 +349,7 @@ export const BulkOrder = () => {
                     id="message"
                     name="message"
                     rows="4"
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition-colors"
+                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#008fc4] focus:border-[#008fc4] outline-none transition-colors"
                     placeholder="Any specific requirements, delivery preferences, or questions you'd like us to address..."
                   />
                 </div>
@@ -379,7 +379,7 @@ export const BulkOrder = () => {
       </section>
 
       {/* Contact Information Section */}
-      <section className="py-12 md:py-16 bg-gradient-to-r from-amber-600 to-emerald-700 text-white">
+      <section className="py-12 md:py-16 bg-gradient-to-r from-[#1b2666] to-[#008fc4] text-white">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-8 text-center">
@@ -387,23 +387,23 @@ export const BulkOrder = () => {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
               <div className="text-center">
-                <Phone className="w-8 h-8 mx-auto mb-4 text-amber-200" />
+                <Phone className="w-8 h-8 mx-auto mb-4 text-[#e0a503]" />
                 <h3 className="font-semibold mb-2">Phone</h3>
-                <a href="tel:+1234567890" className="text-amber-100 hover:text-white transition-colors">
+                <a href="tel:+1234567890" className="text-white hover:text-[#e0a503] transition-colors">
                   +1 (234) 567-890
                 </a>
               </div>
               <div className="text-center">
-                <Mail className="w-8 h-8 mx-auto mb-4 text-amber-200" />
+                <Mail className="w-8 h-8 mx-auto mb-4 text-[#e0a503]" />
                 <h3 className="font-semibold mb-2">Email</h3>
-                <a href="mailto:bulk@oilbusiness.com" className="text-amber-100 hover:text-white transition-colors">
+                <a href="mailto:bulk@oilbusiness.com" className="text-white hover:text-[#e0a503] transition-colors">
                   bulk@oilbusiness.com
                 </a>
               </div>
               <div className="text-center">
-                <Building2 className="w-8 h-8 mx-auto mb-4 text-amber-200" />
+                <Building2 className="w-8 h-8 mx-auto mb-4 text-[#e0a503]" />
                 <h3 className="font-semibold mb-2">Business Hours</h3>
-                <p className="text-amber-100 text-sm">
+                <p className="text-white text-sm">
                   Mon-Fri: 9 AM - 6 PM<br />
                   Sat: 10 AM - 2 PM
                 </p>

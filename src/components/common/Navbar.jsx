@@ -31,7 +31,7 @@ export const Navbar = () => {
           {/* Logo */}
           <Link 
             to="/" 
-            className="text-xl md:text-2xl font-bold text-amber-600 hover:text-amber-700 transition-colors"
+            className="text-xl md:text-2xl font-bold text-[#e0a503] hover:text-[#c89403] transition-colors"
           >
             Oil Business
           </Link>
@@ -42,7 +42,7 @@ export const Navbar = () => {
               <Link
                 key={link.path}
                 to={link.path}
-                className="text-gray-800 hover:text-amber-600 transition-colors font-medium text-sm lg:text-base"
+                className="text-gray-800 hover:text-[#008fc4] transition-colors font-medium text-sm lg:text-base"
               >
                 {link.label}
               </Link>
@@ -52,7 +52,7 @@ export const Navbar = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={toggleMobileMenu}
-            className="md:hidden text-gray-800 hover:text-amber-600 transition-colors p-2"
+            className="md:hidden text-gray-800 hover:text-[#008fc4] transition-colors p-2"
             aria-label="Toggle menu"
             aria-expanded={isMobileMenuOpen}
           >
@@ -68,7 +68,7 @@ export const Navbar = () => {
                 key={link.path}
                 to={link.path}
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="block py-3 px-2 text-gray-800 hover:text-amber-600 hover:bg-amber-50 transition-colors font-medium"
+                className="block py-3 px-2 text-gray-800 hover:text-[#008fc4] hover:bg-[#eee8ef] transition-colors font-medium"
               >
                 {link.label}
               </Link>

@@ -86,15 +86,15 @@ export const Quality = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-white to-amber-50">
+    <div className="min-h-screen bg-gradient-to-b from-white to-[#eee8ef]">
       {/* Hero Section */}
-      <section className="bg-gradient-to-r from-amber-600 to-emerald-700 text-white py-12 md:py-16">
+      <section className="bg-gradient-to-r from-[#1b2666] to-[#008fc4] text-white py-12 md:py-16">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-4">
               Quality & Trust Assurance
             </h1>
-            <p className="text-lg md:text-xl text-amber-50">
+            <p className="text-lg md:text-xl text-white">
               Our commitment to excellence is backed by industry-leading certifications
               and rigorous quality assurance processes
             </p>
@@ -126,7 +126,7 @@ export const Quality = () => {
       <section className="py-12 md:py-16 bg-white">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
-            <div className="bg-gradient-to-br from-amber-50 to-emerald-50 rounded-lg p-8 md:p-12 border-2 border-amber-200">
+            <div className="bg-gradient-to-br from-[#eee8ef] to-[#afc3ce] rounded-lg p-8 md:p-12 border-2 border-[#afc3ce]">
               <div className="flex items-center gap-4 mb-6">
                 <div className="text-5xl">🏛️</div>
                 <div>
@@ -134,7 +134,7 @@ export const Quality = () => {
                     FSSAI Certification
                   </h2>
                   <p className="text-gray-700 font-semibold">
-                    License Number: <span className="text-amber-600">FSSAI-123456789</span>
+                    License Number: <span className="text-[#008fc4]">FSSAI-123456789</span>
                   </p>
                 </div>
               </div>
@@ -155,7 +155,7 @@ export const Quality = () => {
                   <li>Transparent labeling and packaging</li>
                   <li>Safe handling and storage practices</li>
                 </ul>
-                <p className="pt-4 border-t border-amber-200">
+                <p className="pt-4 border-t border-[#afc3ce]">
                   All our products are manufactured in FSSAI-approved facilities and undergo
                   regular quality checks to ensure compliance with food safety standards.
                 </p>
@@ -174,7 +174,7 @@ export const Quality = () => {
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
             {/* ISO 22000 */}
-            <div className="bg-white rounded-lg p-8 shadow-md border-2 border-amber-100">
+            <div className="bg-white rounded-lg p-8 shadow-md border-2 border-[#eee8ef]">
               <div className="flex items-center gap-4 mb-6">
                 <div className="text-4xl">🏆</div>
                 <h3 className="text-2xl font-bold text-gray-900">ISO 22000:2018</h3>
@@ -185,26 +185,26 @@ export const Quality = () => {
               </p>
               <ul className="space-y-2 text-gray-700">
                 <li className="flex items-start gap-2">
-                  <CheckCircle className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
+                  <CheckCircle className="w-5 h-5 text-[#008fc4] flex-shrink-0 mt-0.5" />
                   <span>Systematic approach to food safety</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <CheckCircle className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
+                  <CheckCircle className="w-5 h-5 text-[#008fc4] flex-shrink-0 mt-0.5" />
                   <span>Risk-based food safety management</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <CheckCircle className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
+                  <CheckCircle className="w-5 h-5 text-[#008fc4] flex-shrink-0 mt-0.5" />
                   <span>Continuous improvement processes</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <CheckCircle className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
+                  <CheckCircle className="w-5 h-5 text-[#008fc4] flex-shrink-0 mt-0.5" />
                   <span>Compliance with international standards</span>
                 </li>
               </ul>
             </div>
 
             {/* HACCP */}
-            <div className="bg-white rounded-lg p-8 shadow-md border-2 border-amber-100">
+            <div className="bg-white rounded-lg p-8 shadow-md border-2 border-[#eee8ef]">
               <div className="flex items-center gap-4 mb-6">
                 <div className="text-4xl">✅</div>
                 <h3 className="text-2xl font-bold text-gray-900">HACCP Certified</h3>
@@ -215,19 +215,19 @@ export const Quality = () => {
               </p>
               <ul className="space-y-2 text-gray-700">
                 <li className="flex items-start gap-2">
-                  <CheckCircle className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
+                  <CheckCircle className="w-5 h-5 text-[#008fc4] flex-shrink-0 mt-0.5" />
                   <span>Identification and control of hazards</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <CheckCircle className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
+                  <CheckCircle className="w-5 h-5 text-[#008fc4] flex-shrink-0 mt-0.5" />
                   <span>Critical control point monitoring</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <CheckCircle className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
+                  <CheckCircle className="w-5 h-5 text-[#008fc4] flex-shrink-0 mt-0.5" />
                   <span>Preventive food safety measures</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <CheckCircle className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
+                  <CheckCircle className="w-5 h-5 text-[#008fc4] flex-shrink-0 mt-0.5" />
                   <span>Documented safety procedures</span>
                 </li>
               </ul>
@@ -247,9 +247,9 @@ export const Quality = () => {
             {qualityProcess.map((process, index) => (
               <div
                 key={index}
-                className="bg-gradient-to-br from-amber-50 to-emerald-50 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 border border-amber-100"
+                className="bg-gradient-to-br from-[#eee8ef] to-[#afc3ce] p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 border border-[#eee8ef]"
               >
-                <div className="text-amber-600 mb-4">{process.icon}</div>
+                <div className="text-[#008fc4] mb-4">{process.icon}</div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">{process.title}</h3>
                 <p className="text-gray-700 text-sm leading-relaxed">{process.description}</p>
               </div>
@@ -259,20 +259,20 @@ export const Quality = () => {
       </section>
 
       {/* Trust Statement Section */}
-      <section className="py-12 md:py-16 bg-gradient-to-r from-amber-600 to-emerald-700 text-white">
+      <section className="py-12 md:py-16 bg-gradient-to-r from-[#1b2666] to-[#008fc4] text-white">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <Shield className="w-16 h-16 mx-auto mb-6 text-amber-200" />
+            <Shield className="w-16 h-16 mx-auto mb-6 text-[#e0a503]" />
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
               Your Trust is Our Priority
             </h2>
-            <p className="text-lg md:text-xl text-amber-50 mb-8 leading-relaxed">
+            <p className="text-lg md:text-xl text-white mb-8 leading-relaxed">
               We understand that quality and safety are non-negotiable when it comes to food products.
               That's why we go above and beyond industry standards to ensure every bottle meets our
               rigorous quality criteria. From sourcing to packaging, we maintain the highest levels
               of excellence and transparency.
             </p>
-            <p className="text-lg text-amber-100">
+            <p className="text-lg text-white">
               When you choose our products, you're choosing quality you can trust.
             </p>
           </div>

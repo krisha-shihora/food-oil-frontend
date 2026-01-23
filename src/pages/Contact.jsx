@@ -36,11 +36,11 @@ export const Contact = () => {
   return (
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
-      <section className="bg-gradient-to-r from-amber-600 to-emerald-700 text-white py-12 md:py-16">
+      <section className="bg-gradient-to-r from-[#1b2666] to-[#008fc4] text-white py-12 md:py-16">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-4">Get in Touch</h1>
-            <p className="text-lg md:text-xl text-amber-50">
+            <p className="text-lg md:text-xl text-white">
               We'd love to hear from you. Reach out to us with any questions, 
               feedback, or inquiries.
             </p>
@@ -49,7 +49,7 @@ export const Contact = () => {
       </section>
 
       {/* Contact Information Cards */}
-      <section className="py-12 md:py-16 bg-gradient-to-b from-white to-amber-50">
+      <section className="py-12 md:py-16 bg-gradient-to-b from-white to-[#eee8ef]">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 max-w-6xl mx-auto">
             {contactInfo.map((info, index) => (
@@ -57,7 +57,7 @@ export const Contact = () => {
                 key={index}
                 className="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 border border-gray-100 text-center"
               >
-                <div className="text-amber-600 mb-4 flex justify-center">{info.icon}</div>
+                <div className="text-[#008fc4] mb-4 flex justify-center">{info.icon}</div>
                 <h3 className="text-lg font-bold text-gray-900 mb-2">{info.title}</h3>
                 <p className="text-gray-700 text-sm mb-1">{info.content}</p>
                 <p className="text-gray-600 text-xs">{info.subContent}</p>
@@ -112,7 +112,7 @@ export const Contact = () => {
                         type="text"
                         id="first-name"
                         name="first-name"
-                        className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition-colors"
+                        className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#008fc4] focus:border-[#008fc4] outline-none transition-colors"
                         placeholder="John"
                         required
                       />
@@ -125,7 +125,7 @@ export const Contact = () => {
                         type="text"
                         id="last-name"
                         name="last-name"
-                        className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition-colors"
+                        className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#008fc4] focus:border-[#008fc4] outline-none transition-colors"
                         placeholder="Doe"
                         required
                       />
@@ -140,7 +140,7 @@ export const Contact = () => {
                       type="email"
                       id="email"
                       name="email"
-                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition-colors"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#008fc4] focus:border-[#008fc4] outline-none transition-colors"
                       placeholder="your.email@example.com"
                       required
                     />
@@ -154,7 +154,7 @@ export const Contact = () => {
                       type="tel"
                       id="phone"
                       name="phone"
-                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition-colors"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#008fc4] focus:border-[#008fc4] outline-none transition-colors"
                       placeholder="+1 (234) 567-8900"
                     />
                   </div>
@@ -166,7 +166,7 @@ export const Contact = () => {
                     <select
                       id="subject"
                       name="subject"
-                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition-colors"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#008fc4] focus:border-[#008fc4] outline-none transition-colors"
                       required
                     >
                       <option value="">Select a subject</option>
@@ -187,7 +187,7 @@ export const Contact = () => {
                       id="message"
                       name="message"
                       rows="5"
-                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition-colors resize-none"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#008fc4] focus:border-[#008fc4] outline-none transition-colors resize-none"
                       placeholder="Please share your questions, feedback, or inquiries..."
                       required
                     />
@@ -218,7 +218,7 @@ export const Contact = () => {
       </section>
 
       {/* Additional Contact Section */}
-      <section className="py-12 md:py-16 bg-gradient-to-b from-amber-50 to-white">
+      <section className="py-12 md:py-16 bg-gradient-to-b from-[#eee8ef] to-white">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <SectionHeader
@@ -227,23 +227,23 @@ export const Contact = () => {
             />
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
               <div className="bg-white p-6 rounded-lg shadow-md text-center border border-gray-100">
-                <Phone className="w-8 h-8 mx-auto mb-4 text-amber-600" />
+                <Phone className="w-8 h-8 mx-auto mb-4 text-[#008fc4]" />
                 <h3 className="font-bold text-gray-900 mb-2">Call Us</h3>
-                <a href="tel:+1234567890" className="text-amber-600 hover:text-amber-700 transition-colors">
+                <a href="tel:+1234567890" className="text-[#008fc4] hover:text-[#007aa3] transition-colors">
                   +1 (234) 567-890
                 </a>
                 <p className="text-sm text-gray-600 mt-2">Available during business hours</p>
               </div>
               <div className="bg-white p-6 rounded-lg shadow-md text-center border border-gray-100">
-                <Mail className="w-8 h-8 mx-auto mb-4 text-amber-600" />
+                <Mail className="w-8 h-8 mx-auto mb-4 text-[#008fc4]" />
                 <h3 className="font-bold text-gray-900 mb-2">Email Us</h3>
-                <a href="mailto:info@oilbusiness.com" className="text-amber-600 hover:text-amber-700 transition-colors">
+                <a href="mailto:info@oilbusiness.com" className="text-[#008fc4] hover:text-[#007aa3] transition-colors">
                   info@oilbusiness.com
                 </a>
                 <p className="text-sm text-gray-600 mt-2">We respond within 24 hours</p>
               </div>
               <div className="bg-white p-6 rounded-lg shadow-md text-center border border-gray-100">
-                <MapPin className="w-8 h-8 mx-auto mb-4 text-amber-600" />
+                <MapPin className="w-8 h-8 mx-auto mb-4 text-[#008fc4]" />
                 <h3 className="font-bold text-gray-900 mb-2">Visit Us</h3>
                 <p className="text-gray-700 text-sm">
                   123 Oil Street<br />

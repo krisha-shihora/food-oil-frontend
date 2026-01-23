@@ -40,7 +40,7 @@ export const ProductDetails = () => {
     return (
       <div className="min-h-screen bg-white py-8 md:py-12 flex items-center justify-center">
         <div className="text-center">
-          <Loader2 className="w-8 h-8 text-amber-600 animate-spin mx-auto mb-4" />
+          <Loader2 className="w-8 h-8 text-[#008fc4] animate-spin mx-auto mb-4" />
           <p className="text-gray-600">Loading product...</p>
         </div>
       </div>
@@ -57,7 +57,7 @@ export const ProductDetails = () => {
         {/* Back Button */}
         <Link
           to="/products"
-          className="inline-flex items-center text-gray-600 hover:text-amber-600 mb-6 transition-colors"
+          className="inline-flex items-center text-gray-600 hover:text-[#008fc4] mb-6 transition-colors"
         >
           <ArrowLeft className="w-5 h-5 mr-2" />
           Back to Products
@@ -66,7 +66,7 @@ export const ProductDetails = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12 mb-12">
           {/* Product Image */}
           <div className="w-full">
-            <div className="bg-amber-50 rounded-lg overflow-hidden shadow-lg">
+            <div className="bg-[#eee8ef] rounded-lg overflow-hidden shadow-lg">
               <img
                 src={product.image}
                 alt={product.name}
@@ -76,7 +76,7 @@ export const ProductDetails = () => {
                   const parent = e.target.parentElement;
                   if (parent && !parent.querySelector('.image-placeholder')) {
                     const placeholder = document.createElement('div');
-                    placeholder.className = 'image-placeholder w-full h-full min-h-[400px] flex items-center justify-center bg-gradient-to-br from-amber-200 to-emerald-200 text-gray-700 font-semibold text-lg p-8 text-center';
+                    placeholder.className = 'image-placeholder w-full h-full min-h-[400px] flex items-center justify-center bg-gradient-to-br from-[#afc3ce] to-[#008fc4] text-gray-700 font-semibold text-lg p-8 text-center';
                     placeholder.textContent = product.name;
                     parent.appendChild(placeholder);
                   }
@@ -97,7 +97,7 @@ export const ProductDetails = () => {
             {/* Starting Price */}
             <div className="mb-6">
               <p className="text-sm text-gray-600 mb-2">Starting from</p>
-              <p className="text-3xl font-bold text-amber-600">
+              <p className="text-3xl font-bold text-[#008fc4]">
                 {product.packSizes[0]?.price || 'N/A'}
               </p>
             </div>
@@ -126,9 +126,9 @@ export const ProductDetails = () => {
               {product.benefits.map((benefit, index) => (
               <div
                 key={index}
-                className="flex items-start gap-3 p-4 bg-emerald-50 rounded-lg border border-emerald-100"
+                className="flex items-start gap-3 p-4 bg-[#afc3ce] rounded-lg border border-[#afc3ce]"
               >
-                <div className="flex-shrink-0 w-6 h-6 rounded-full bg-emerald-600 flex items-center justify-center mt-0.5">
+                <div className="flex-shrink-0 w-6 h-6 rounded-full bg-[#008fc4] flex items-center justify-center mt-0.5">
                   <span className="text-white text-xs font-bold">✓</span>
                 </div>
                 <p className="text-gray-700">{benefit}</p>
@@ -146,9 +146,9 @@ export const ProductDetails = () => {
               {product.usage.map((use, index) => (
               <div
                 key={index}
-                className="flex items-start gap-3 p-4 bg-amber-50 rounded-lg border border-amber-100"
+                className="flex items-start gap-3 p-4 bg-[#eee8ef] rounded-lg border border-[#eee8ef]"
               >
-                <div className="flex-shrink-0 w-6 h-6 rounded-full bg-amber-600 flex items-center justify-center mt-0.5">
+                <div className="flex-shrink-0 w-6 h-6 rounded-full bg-[#008fc4] flex items-center justify-center mt-0.5">
                   <span className="text-white text-xs font-bold">{index + 1}</span>
                 </div>
                 <p className="text-gray-700">{use}</p>
@@ -164,7 +164,7 @@ export const ProductDetails = () => {
             <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Nutritional Information</h2>
             <div className="bg-gray-50 rounded-lg overflow-hidden border border-gray-200">
               <table className="w-full">
-                <thead className="bg-amber-600 text-white">
+                <thead className="bg-[#1b2666] text-white">
                   <tr>
                     <th className="px-6 py-4 text-left font-semibold">Nutrient</th>
                     <th className="px-6 py-4 text-left font-semibold">Value</th>
@@ -194,13 +194,13 @@ export const ProductDetails = () => {
               {product.packSizes.map((pack, index) => (
               <div
                 key={index}
-                className="bg-gradient-to-br from-amber-50 to-emerald-50 p-6 rounded-lg border-2 border-amber-200 hover:border-amber-400 transition-colors text-center"
+                className="bg-gradient-to-br from-[#eee8ef] to-[#afc3ce] p-6 rounded-lg border-2 border-[#afc3ce] hover:border-[#008fc4] transition-colors text-center"
               >
                 <div className="mb-3">
-                  <Package className="w-8 h-8 mx-auto text-amber-600 mb-2" />
+                  <Package className="w-8 h-8 mx-auto text-[#008fc4] mb-2" />
                   <p className="font-semibold text-gray-900 text-lg mb-2">{pack.size}</p>
                 </div>
-                <p className="text-2xl font-bold text-amber-600 mb-4">{pack.price}</p>
+                <p className="text-2xl font-bold text-[#008fc4] mb-4">{pack.price}</p>
                 <Button variant="primary" className="w-full text-sm py-2">
                   Select Size
                 </Button>
@@ -211,21 +211,21 @@ export const ProductDetails = () => {
         )}
 
         {/* Bottom CTA Section */}
-        <section className="bg-gradient-to-r from-amber-600 to-emerald-700 rounded-lg p-8 md:p-12 text-white text-center">
+        <section className="bg-gradient-to-r from-[#1b2666] to-[#008fc4] rounded-lg p-8 md:p-12 text-white text-center">
           <h2 className="text-2xl md:text-3xl font-bold mb-4">
             Ready to Order?
           </h2>
-          <p className="text-lg mb-6 text-amber-50">
+          <p className="text-lg mb-6 text-white">
             Contact us for bulk orders or wholesale pricing
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link to="/contact">
-              <Button variant="primary" className="bg-white text-amber-600 hover:bg-amber-50">
+              <Button variant="primary" className="bg-white text-[#008fc4] hover:bg-[#eee8ef]">
                 Contact Us
               </Button>
             </Link>
             <Link to="/bulk-order">
-              <Button variant="secondary" className="bg-emerald-800 hover:bg-emerald-900 border-2 border-white">
+              <Button variant="secondary" className="bg-[#008fc4] hover:bg-[#007aa3] border-2 border-white">
                 Bulk Order
               </Button>
             </Link>

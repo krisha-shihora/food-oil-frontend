@@ -35,13 +35,13 @@ export const About = () => {
   return (
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
-      <section className="bg-gradient-to-r from-amber-600 to-emerald-700 text-white py-12 md:py-16 lg:py-20">
+      <section className="bg-gradient-to-r from-[#1b2666] to-[#008fc4] text-white py-12 md:py-16 lg:py-20">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
               About Our Company
             </h1>
-            <p className="text-lg md:text-xl text-amber-50 leading-relaxed">
+            <p className="text-lg md:text-xl text-white leading-relaxed">
               Dedicated to bringing you the finest quality oils from around the world, 
               with a commitment to excellence, sustainability, and your health.
             </p>
@@ -50,7 +50,7 @@ export const About = () => {
       </section>
 
       {/* Company Story Section */}
-      <section className="py-12 md:py-16 lg:py-20 bg-gradient-to-b from-white to-amber-50">
+      <section className="py-12 md:py-16 lg:py-20 bg-gradient-to-b from-white to-[#ebf9ff]">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <SectionHeader
@@ -95,9 +95,9 @@ export const About = () => {
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 max-w-5xl mx-auto">
             {/* Vision */}
-            <div className="bg-gradient-to-br from-amber-50 to-emerald-50 rounded-lg p-8 md:p-10 shadow-lg border-2 border-amber-200">
+            <div className="bg-gradient-to-br from-[#eee8ef] to-[#afc3ce] rounded-lg p-8 md:p-10 shadow-lg border-2 border-[#afc3ce]">
               <div className="flex items-center gap-4 mb-6">
-                <Target className="w-12 h-12 text-amber-600" />
+                <Target className="w-12 h-12 text-[#008fc4]" />
                 <h2 className="text-3xl md:text-4xl font-bold text-gray-900">Our Vision</h2>
               </div>
               <p className="text-gray-700 text-lg leading-relaxed">
@@ -108,9 +108,9 @@ export const About = () => {
             </div>
 
             {/* Mission */}
-            <div className="bg-gradient-to-br from-emerald-50 to-amber-50 rounded-lg p-8 md:p-10 shadow-lg border-2 border-emerald-200">
+            <div className="bg-gradient-to-br from-[#afc3ce] to-[#eee8ef] rounded-lg p-8 md:p-10 shadow-lg border-2 border-[#008fc4]">
               <div className="flex items-center gap-4 mb-6">
-                <Globe className="w-12 h-12 text-emerald-600" />
+                <Globe className="w-12 h-12 text-[#008fc4]" />
                 <h2 className="text-3xl md:text-4xl font-bold text-gray-900">Our Mission</h2>
               </div>
               <p className="text-gray-700 text-lg leading-relaxed">
@@ -125,7 +125,7 @@ export const About = () => {
       </section>
 
       {/* Manufacturing Philosophy Section */}
-      <section className="py-12 md:py-16 lg:py-20 bg-gradient-to-b from-amber-50 to-white">
+      <section className="py-12 md:py-16 lg:py-20 bg-gradient-to-b from-[#ebf9ff] to-white">
         <div className="container mx-auto px-4">
           <SectionHeader
             title="Our Manufacturing Philosophy"
@@ -135,8 +135,8 @@ export const About = () => {
             <div className="bg-white rounded-lg shadow-lg p-8 md:p-12 border border-gray-200">
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center">
-                    <Leaf className="w-6 h-6 text-amber-600" />
+                  <div className="flex-shrink-0 w-12 h-12 bg-[#eee8ef] rounded-full flex items-center justify-center">
+                    <Leaf className="w-6 h-6 text-[#008fc4]" />
                   </div>
                   <div>
                     <h3 className="text-xl font-bold text-gray-900 mb-2">Natural & Pure</h3>
@@ -150,8 +150,8 @@ export const About = () => {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center">
-                    <Award className="w-6 h-6 text-emerald-600" />
+                  <div className="flex-shrink-0 w-12 h-12 bg-[#afc3ce] rounded-full flex items-center justify-center">
+                    <Award className="w-6 h-6 text-[#008fc4]" />
                   </div>
                   <div>
                     <h3 className="text-xl font-bold text-gray-900 mb-2">Quality First</h3>
@@ -165,8 +165,8 @@ export const About = () => {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center">
-                    <Users className="w-6 h-6 text-amber-600" />
+                  <div className="flex-shrink-0 w-12 h-12 bg-[#eee8ef] rounded-full flex items-center justify-center">
+                    <Users className="w-6 h-6 text-[#008fc4]" />
                   </div>
                   <div>
                     <h3 className="text-xl font-bold text-gray-900 mb-2">Ethical Sourcing</h3>
@@ -180,8 +180,8 @@ export const About = () => {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center">
-                    <Heart className="w-6 h-6 text-emerald-600" />
+                  <div className="flex-shrink-0 w-12 h-12 bg-[#afc3ce] rounded-full flex items-center justify-center">
+                    <Heart className="w-6 h-6 text-[#008fc4]" />
                   </div>
                   <div>
                     <h3 className="text-xl font-bold text-gray-900 mb-2">Continuous Improvement</h3>
@@ -210,9 +210,9 @@ export const About = () => {
             {values.map((value, index) => (
               <div
                 key={index}
-                className="bg-gradient-to-br from-amber-50 to-emerald-50 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 border border-amber-100 text-center"
+                className="bg-gradient-to-br from-[#eee8ef] to-[#afc3ce] p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 border border-[#eee8ef] text-center"
               >
-                <div className="text-amber-600 mb-4 flex justify-center">{value.icon}</div>
+                <div className="text-[#008fc4] mb-4 flex justify-center">{value.icon}</div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">{value.title}</h3>
                 <p className="text-gray-700 text-sm leading-relaxed">{value.description}</p>
               </div>
@@ -222,18 +222,18 @@ export const About = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-12 md:py-16 bg-gradient-to-r from-amber-600 to-emerald-700 text-white">
+      <section className="py-12 md:py-16 bg-gradient-to-r from-[#1b2666] to-[#008fc4] text-white">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Experience the Difference
             </h2>
-            <p className="text-lg md:text-xl text-amber-50 mb-8">
+            <p className="text-lg md:text-xl text-white mb-8">
               Discover our premium collection of oils and taste the quality that sets us apart
             </p>
             <a
               href="/products"
-              className="inline-block px-8 py-3 bg-white text-amber-600 rounded-lg hover:bg-amber-50 transition-colors font-semibold text-lg"
+              className="inline-block px-8 py-3 bg-white text-[#1b2666] rounded-lg hover:bg-[#eee8ef] transition-colors font-semibold text-lg"
             >
               Explore Our Products
             </a>
