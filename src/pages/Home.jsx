@@ -266,15 +266,15 @@ export const Home = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link to="/products">
-                <Button variant="primary" className="bg-white text-[#1b2666] hover:bg-[#eee8ef]">
+                <button className="inline-flex items-center justify-center px-6 py-3 md:px-8 md:py-3 text-sm md:text-base font-semibold rounded-lg transition-all duration-200 bg-white text-[#1b2666] hover:bg-[#eee8ef] border-2 border-[#1b2666] shadow-md hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-[#1b2666] focus:ring-offset-2">
                   Shop Now
                   <ArrowRight className="ml-2 w-5 h-5" />
-                </Button>
+                </button>
               </Link>
               <Link to="/contact">
-                <Button variant="secondary" className="bg-[#008fc4] hover:bg-[#007aa3] border-2 border-white">
+                <button className="inline-flex items-center justify-center px-6 py-3 md:px-8 md:py-3 text-sm md:text-base font-semibold rounded-lg transition-all duration-200 bg-[#008fc4] text-white hover:bg-[#007aa3] border-2 border-white shadow-md hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-[#008fc4] focus:ring-offset-2">
                   Contact Us
-                </Button>
+                </button>
               </Link>
             </div>
           </div>

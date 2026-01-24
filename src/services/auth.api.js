@@ -44,3 +44,19 @@ export const verifyToken = async () => {
     throw error;
   }
 };
+
+/**
+ * Change password (admin only)
+ * @param {object} passwordData - Password change data (currentPassword, newPassword)
+ * @returns {Promise} Success response
+ */
+export const changePassword = async (passwordData) => {
+  try {
+    // Note: Backend endpoint needs to be implemented
+    // Expected endpoint: PUT /api/auth/change-password
+    const response = await apiService.put('/auth/change-password', passwordData);
+    return response;
+  } catch (error) {
+    throw error;
+  }
+};

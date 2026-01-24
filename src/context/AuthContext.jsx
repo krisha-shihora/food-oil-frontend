@@ -1,4 +1,4 @@
-import { createContext, useContext, useState, useEffect } from 'react';
+import { createContext, useContext, useState, useEffect, useCallback } from 'react';
 import { login as loginAPI, getProfile, verifyToken } from '../services/auth.api.js';
 
 /**
@@ -22,6 +22,16 @@ export const AuthProvider = ({ children }) => {
   const [token, setToken] = useState(localStorage.getItem('authToken') || null);
   const [loading, setLoading] = useState(true);
   const [isAuthenticated, setIsAuthenticated] = useState(false);
+
+  /**
+   * Logout function
+   */
+  const logout = useCallback(() => {
+    localStorage.removeItem('authToken');
+    setToken(null);
+    setUser(null);
+    setIsAuthenticated(false);
+  }, []);
 
   // Check if token is valid on mount
   useEffect(() => {
@@ -55,6 +65,18 @@ export const AuthProvider = ({ children }) => {
     checkAuth();
   }, []);
 
+  // Listen for logout events from API interceptor (401 errors)
+  useEffect(() => {
+    const handleLogout = () => {
+      logout();
+    };
+
+    window.addEventListener('auth:logout', handleLogout);
+    return () => {
+      window.removeEventListener('auth:logout', handleLogout);
+    };
+  }, [logout]);
+
   /**
    * Login function
    * @param {string} email - User email
@@ -80,16 +102,6 @@ export const AuthProvider = ({ children }) => {
         errors: error.errors || [],
       };
     }
-  };
-
-  /**
-   * Logout function
-   */
-  const logout = () => {
-    localStorage.removeItem('authToken');
-    setToken(null);
-    setUser(null);
-    setIsAuthenticated(false);
   };
 
   /**

@@ -7,7 +7,7 @@ import axios from 'axios';
 
 // Create axios instance with base configuration
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL,
+  baseURL: import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api',
   timeout: 30000, // 30 seconds
   headers: {
     'Content-Type': 'application/json',
@@ -43,6 +43,37 @@ api.interceptors.response.use(
     if (error.response) {
       // Server responded with error status
       const { status, data } = error.response;
+
+      // Handle 401 Unauthorized - Token expired or invalid
+      if (status === 401) {
+        // Clear auth token
+        localStorage.removeItem('authToken');
+        
+        // Dispatch custom event for AuthContext to handle logout
+        window.dispatchEvent(new CustomEvent('auth:logout', { detail: { reason: 'token_expired' } }));
+        
+        // Redirect to login if on admin route
+        if (window.location.pathname.startsWith('/admin') && window.location.pathname !== '/admin/login') {
+          window.location.href = '/admin/login';
+        }
+
+        // Log error in development
+        if (import.meta.env.DEV) {
+          console.error('API Error (401): Token expired or invalid', {
+            status,
+            message: data?.message || error.message,
+            url: error.config?.url,
+          });
+        }
+
+        // Return formatted error
+        return Promise.reject({
+          status,
+          message: data?.message || 'Session expired. Please login again.',
+          errors: data?.errors || [],
+          data: data?.data || null,
+        });
+      }
 
       // Log error in development
       if (import.meta.env.DEV) {
