@@ -30,7 +30,7 @@ export const Footer = () => {
           {/* Company Info */}
           <div className="lg:col-span-1">
             <h3 className="text-xl md:text-2xl font-bold text-[#e0a503] mb-4">
-              Oil Business
+              Sudha Bindu
             </h3>
             <p className="text-[#afc3ce] text-sm mb-4">
               Premium quality oils for your health and wellness.
@@ -110,7 +110,7 @@ export const Footer = () => {
 
         {/* Copyright */}
         <div className="border-t border-[#008fc4] mt-8 pt-6 text-center text-[#afc3ce] text-sm">
-          <p>&copy; {currentYear} Oil Business. All rights reserved.</p>
+          <p>&copy; {currentYear} Sudha Bindu. All rights reserved.</p>
         </div>
       </div>
     </footer>

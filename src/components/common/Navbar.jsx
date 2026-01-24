@@ -33,7 +33,7 @@ export const Navbar = () => {
             to="/" 
             className="text-xl md:text-2xl font-bold text-[#e0a503] hover:text-[#c89403] transition-colors"
           >
-            Oil Business
+            Sudha Bindu
           </Link>
 
           {/* Desktop Navigation */}

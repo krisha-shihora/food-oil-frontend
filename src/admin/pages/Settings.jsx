@@ -60,7 +60,9 @@ export const Settings = () => {
   const fetchSystemStatus = async () => {
     try {
       setLoadingStatus(true);
-      const health = await getDetailedHealth();
+      const response = await getDetailedHealth();
+      // Handle both direct response and wrapped response.data
+      const health = response?.data || response;
       setSystemStatus(health);
     } catch (err) {
       console.error('Fetch system status error:', err);
@@ -172,7 +174,14 @@ export const Settings = () => {
    * Get status badge color
    */
   const getStatusColor = (status) => {
-    switch (status?.toLowerCase()) {
+    // Convert status to string and handle null/undefined
+    if (status == null) {
+      return 'bg-yellow-100 text-yellow-800';
+    }
+    
+    const statusStr = String(status).toLowerCase();
+    
+    switch (statusStr) {
       case 'healthy':
       case 'connected':
       case 'ready':
